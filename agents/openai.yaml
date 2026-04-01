@@ -1,0 +1,4 @@
+version: 1
+display_name: Supawidow
+short_description: Scrapling-powered extraction for ranked pages, selectors, links, and snapshots.
+default_prompt: Use Supawidow when you need resilient page extraction, TopHub parsing, or saved page snapshots.

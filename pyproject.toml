@@ -1,0 +1,29 @@
+[project]
+name = "supawidow"
+version = "0.1.0"
+description = "A Scrapling-powered Codex skill and CLI for resilient page extraction, ranked-list scraping, and repeatable web collection."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+  { name = "Cyclone", email = "cyc4cyclone@gmail.com" }
+]
+dependencies = [
+  "scrapling[fetchers]>=0.4.3,<0.5",
+]
+
+[project.scripts]
+supawidow = "supawidow.cli:main"
+
+[dependency-groups]
+dev = [
+  "pip-audit>=2.9,<3",
+  "pytest>=8.4,<9",
+]
+
+[tool.setuptools]
+packages = ["supawidow"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
